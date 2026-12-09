@@ -5,11 +5,9 @@ Keep it to one page. Write it first, then update it when testing changes your mi
 **Product:** [Name] · **Team:** [Names] · **Product Page:** [Link]
 
 ## 1. Who is it for?
+This is for Yaya, a middle aged woman who cares so much about mental wellness and skincare. 
+Will reach her through text message/call.
 
-*A real person or group you can put the prototype in front of before December 8. Not "students" or "busy professionals."*
-
-- **The person:**
-- **How you'll reach them to test:**
 
 ## 2. Their workflow today, and with your product
 
