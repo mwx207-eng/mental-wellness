@@ -4,17 +4,17 @@ Your agent reads this file first. Keep it short and current.
 
 ## Project
 
-- **What this builds:** [One or two sentences]
+- **What this builds:** CleanShelf Match — a 60-second organic skincare label auditor and verified product matcher for busy women aged 45–60.
 - **Who it's for:** see `INTENT.md`
-- **Stack:** [For example: Python 3.12, one HTML page, the OpenRouter API]
+- **Stack:** Python 3.12, Streamlit, OpenRouter API (or OpenAI API)
 - **Product Page:** `docs/index.md`, plain Markdown that GitHub Pages turns into the team's public page. Fill it only with facts from `INTENT.md` and `TEST_LOG.md`, and leave a [bracket] where the team has no answer yet.
 
 ## Commands
 
-- **Install:** `[For example: python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt]`
-- **Run:** `[For example: python app.py]`
-- **Check:** `[For example: python tests/check.py]`
-
+- **Install:** `python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt`
+- **Run:** `streamlit run app.py`
+- **Check:** `python3 -c "import app; print('Import OK')"`
+  
 ## Rules
 
 1. **Plan first.** Before changing more than one file, propose a short plan and wait for a yes.
