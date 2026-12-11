@@ -7,7 +7,7 @@ from openai import OpenAI
 # Load API key from local .env (never commit .env to GitHub)
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
-client = OpenAI(api_key=api_key) if api_key else None
+client = OpenAI(base_url="https://openrouter.ai/api/v1", api_key=api_key) if api_key else None
 
 st.set_page_config(page_title="CleanShelf Match", page_icon="🌿", layout="centered")
 
@@ -160,11 +160,10 @@ Write a crisp, 3-bullet response (max 120 words total):
 """
 
     response = client.chat.completions.create(
-        model="gpt-4o-mini",
+        model="openai/gpt-4o-mini",
         messages=[{"role": "user", "content": prompt}],
         temperature=0.2,
     )
-    return response.choices[0].message.content
 
 
 # --- STREAMLIT UI ---
